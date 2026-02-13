@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "topic": "AI Voice Cloning",
+    "keywords": [
+      "voice clone",
+      "elevenlabs",
+      "ai voice"
+    ],
+    "interest_score": 95,
+    "source": "X trend analysis",
+    "feasibility": {
+      "feasible": false,
+      "score": 19.0,
+      "reasons": []
+    }
+  },
+  "app_idea": {
+    "name": "TrendAI-20260213",
+    "description": "AI-powered app for AI Voice Cloning",
+    "features": [
+      "Core AI feature",
+      "User interface",
+      "Export/Save"
+    ],
+    "tech_stack": [
+      "Python",
+      "Flask",
+      "API integration"
+    ],
+    "type": "web_app"
+  },
+  "project": {
+    "project_dir": "/home/dietpi/.openclaw/ws-trend-hunter/projects/2026-02-13-ai-voice-cloning",
+    "project_name": "2026-02-13-ai-voice-cloning",
+    "app_idea": {
+      "name": "TrendAI-20260213",
+      "description": "AI-powered app for AI Voice Cloning",
+      "features": [
+        "Core AI feature",
+        "User interface",
+        "Export/Save"
+      ],
+      "tech_stack": [
+        "Python",
+        "Flask",
+        "API integration"
+      ],
+      "type": "web_app"
+    }
+  },
+  "timestamp": "2026-02-13T02:00:20.333543"
+}
